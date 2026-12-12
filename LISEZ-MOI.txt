@@ -1,0 +1,14 @@
+AEROCHAIN INDUSTRIES - Mini ERP (projet AEROCHAIN TWIN)
+
+UTILISATION
+1. Dezippez le dossier.
+2. Double-cliquez sur index.html (Chrome, Edge ou Firefox). Aucune installation, pas de connexion requise.
+
+MODULES
+Tableau de bord, Dashboard KPI, Fournisseurs, Composants, Achats, Stock,
+Securite & logistique, Production, Nomenclature (BOM), Reseau M2, Export AnyLogic.
+
+NOTES
+- Donnees alignees sur le fichier M2 Transport & GIS (SUP-, CMP-, PO-, WH-, FAC-).
+- Stocks initiaux, nomenclatures, ordres de fabrication et variabilite de la demande = hypotheses de simulation.
+- Les modifications sont enregistrees dans le navigateur de l'ordinateur utilise. Bouton "Reinitialiser la demo" dans le Tableau de bord.
